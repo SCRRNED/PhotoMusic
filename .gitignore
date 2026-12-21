@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+app/build/
+.work/
+*.jks
+*.keystore
+MinimalEditor-debug.apk
+MinimalEditor-release.apk
+MinimalEditor-release-unsigned.apk
+MinimalEditor-release.aab
