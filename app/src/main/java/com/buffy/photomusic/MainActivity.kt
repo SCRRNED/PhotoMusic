@@ -119,8 +119,7 @@ fun AppScreen() {
     var progress by remember { mutableFloatStateOf(0f) }
     var isWorking by remember { mutableStateOf(false) }
     var outputUri by remember { mutableStateOf<Uri?>(null) }
-    var visible by remember { mutableStateOf(false) }
-    remember { scope.launch { delay(50); visible = true } }
+    var visible by remember { mutableStateOf(true) }
 
     fun durationOf(uri: Uri): Long? {
         return try {
